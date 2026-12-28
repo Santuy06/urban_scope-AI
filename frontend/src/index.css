@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-slate-900/60 backdrop-blur-md border border-white/10 rounded-2xl;
+}
+
+.glass-card-solid {
+  @apply bg-slate-950/90 backdrop-blur-md border-b border-white/10;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-sky-400 to-indigo-400 bg-clip-text text-transparent;
+}

@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@google/genai": "^0.1.2",
+    "axios": "^1.7.9",
     "chart.js": "^4.4.1",
     "framer-motion": "^10.16.4",
     "leaflet": "^1.9.4",
